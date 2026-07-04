@@ -1,0 +1,9 @@
+zone,high_renewable,average_net_export,probability_of_being_net_exporter
+DE_LU,True,16430.7,0.9798
+DE_LU,False,3647.08,0.5783
+DK_1,True,-2089.4,0.1737
+DK_1,False,579.48,0.4845
+ES,True,1779.47,0.6861
+ES,False,305.07,0.4546
+FR,True,2962.69,0.4949
+FR,False,2924.67,0.5131

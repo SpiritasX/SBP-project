@@ -1,0 +1,9 @@
+number_of_hours,zone,high_forecast_load_error,average_net_imports_mw,probability_of_being_net_importer
+3781,DE_LU,True,-7707.14,0.2647
+22522,DE_LU,False,-5095.7,0.38
+3777,DK_1,True,576.52,0.6386
+22441,DK_1,False,-328.18,0.546
+3786,ES,True,-300.19,0.538
+22489,ES,False,-552.79,0.5066
+3743,FR,True,-2449.88,0.5306
+22460,FR,False,-3017.2,0.4814

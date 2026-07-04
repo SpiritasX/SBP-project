@@ -1,0 +1,9 @@
+zone,high_residual_load,average_net_import,probability_of_being_net_importer
+DE_LU,True,180.85,0.5422
+DE_LU,False,-6433.31,0.333
+DK_1,True,-1067.47,0.4397
+DK_1,False,-53.72,0.5792
+ES,True,1122.36,0.7544
+ES,False,-792.02,0.4703
+FR,True,-446.14,0.7044
+FR,False,-3358.39,0.4519

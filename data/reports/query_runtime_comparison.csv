@@ -1,0 +1,6 @@
+query_number,query_name,unoptimized_runtime_seconds,optimized_runtime_seconds,speedup_factor
+1,High renewable hours and net exports,103.7834,0.1234,841.03
+2,High residual load hours and net imports,5013.337149999999,0.1225,40925.2
+3,Low prices during renewable-rich net-export hours,5085.1858,0.1496,33991.88
+4,Flows from cheaper to more expensive zones,13063.9441,0.0723,180690.79
+5,High forecast load error and net imports,5965.9331,0.0915,65201.45
