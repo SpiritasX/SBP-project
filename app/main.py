@@ -1,6 +1,8 @@
 from app.db import get_client, get_db
-from app.dejan import actual_load_price_count
-
+from app import dejan_optimizations
+from app import dejan_runs
+from app.optimized import query1_optimized
+from app.unoptimized import query1
 
 def main():
     client = get_client()
@@ -12,11 +14,11 @@ def main():
     print("actual_load count:", db.actual_load.count_documents({}))
     print("prices count:", db.prices.count_documents({}))
 
-    db.actual_load.create_index([("zone", 1), ("timestamp", 1)], name="idx1")
-    db.prices.create_index([("zone", 1), ("timestamp", 1)], name="idx2")
+    dejan_runs.run_query1(query1, db)
 
-    total = actual_load_price_count(db, limit=1000)
-    print("Count result:", total)
+    dejan_optimizations.prepare(db)
+
+    dejan_runs.run_query1(query1_optimized, db)
 
     client.close()
 
